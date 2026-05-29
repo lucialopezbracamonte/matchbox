@@ -1,0 +1,58 @@
+checkpoint 10:00:00:
+  AAPL  bid 322.3400  ask 322.3900  (24237 live orders)
+  MSFT  bid 172.4400  ask 172.4800  (21594 live orders)
+  SPY   bid 325.1900  ask 325.2000  (1837 live orders)
+  TSLA  bid 640.1200  ask 640.5800  (21775 live orders)
+checkpoint 11:00:00:
+  AAPL  bid 318.9100  ask 318.9800  (23713 live orders)
+  MSFT  bid 171.6900  ask 171.7100  (22237 live orders)
+  SPY   bid 323.7200  ask 323.7400  (1910 live orders)
+  TSLA  bid 637.3700  ask 637.8300  (21954 live orders)
+checkpoint 12:00:00:
+  AAPL  bid 321.9200  ask 321.9500  (24463 live orders)
+  MSFT  bid 171.7800  ask 171.8000  (22496 live orders)
+  SPY   bid 325.1700  ask 325.1800  (1971 live orders)
+  TSLA  bid 645.4400  ask 645.7700  (22309 live orders)
+checkpoint 13:00:00:
+  AAPL  bid 320.4200  ask 320.4500  (24731 live orders)
+  MSFT  bid 171.3800  ask 171.3900  (22297 live orders)
+  SPY   bid 324.2700  ask 324.2800  (1962 live orders)
+  TSLA  bid 645.0700  ask 645.4000  (22538 live orders)
+checkpoint 14:00:00:
+  AAPL  bid 319.9700  ask 320.0000  (25043 live orders)
+  MSFT  bid 171.2700  ask 171.2900  (22491 live orders)
+  SPY   bid 324.5300  ask 324.5500  (1972 live orders)
+  TSLA  bid 645.7800  ask 645.9800  (22475 live orders)
+checkpoint 15:00:00:
+  AAPL  bid 320.9500  ask 321.0000  (25013 live orders)
+  MSFT  bid 172.5800  ask 172.6000  (22189 live orders)
+  SPY   bid 325.8800  ask 325.8900  (1930 live orders)
+  TSLA  bid 638.3100  ask 638.6800  (22309 live orders)
+
+==== replay report: data/01302020.NASDAQ_ITCH50.gz ====
+messages: 423285709 total, 9254374 for tracked symbols
+uncompressed feed: 12.95 GB
+wall time: 19.4 s  |  throughput: 21.8 M msgs/s
+market open 09:30:00, close 16:00:00
+
+message mix: A=184735355 F=1875350 E=8415610 C=139474 X=4990972 D=180285101 U=36777372 P=1779727
+
+AAPL:
+  adds 907157  execs 55395 (3991211 shares)  partial-cancels 10161  deletes 869314  replaces 151325
+  peak live orders: 30275  end-of-feed live: 0
+  F1 missing refs: 0   F2 crossed during continuous: 0
+
+MSFT:
+  adds 842425  execs 86673 (7549784 shares)  partial-cancels 10973  deletes 774217  replaces 119420
+  peak live orders: 26335  end-of-feed live: 0
+  F1 missing refs: 0   F2 crossed during continuous: 0
+
+SPY:
+  adds 2068166  execs 80910 (11615292 shares)  partial-cancels 5928  deletes 2006649  replaces 294868
+  peak live orders: 2024  end-of-feed live: 0
+  F1 missing refs: 0   F2 crossed during continuous: 0
+
+TSLA:
+  adds 422317  execs 91391 (4695599 shares)  partial-cancels 1109  deletes 360452  replaces 95524
+  peak live orders: 27325  end-of-feed live: 0
+  F1 missing refs: 0   F2 crossed during continuous: 0
